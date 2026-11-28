@@ -1,16 +1,34 @@
-# todo_app_couree
+# ✅ Todo App (Provider)
 
-A new Flutter project.
+A task manager built with Flutter, Provider and SQLite.
 
-## Getting Started
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white) ![Provider](https://img.shields.io/badge/Provider-4CAF50?style=for-the-badge&logo=flutter&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
 
-This project is a starting point for a Flutter application.
+## ✨ Features
 
-A few resources to get you started if this is your first Flutter project:
+- Create tasks with a date and a time
+- Done and Archive lists
+- Offline storage with SQLite
 
-- [Lab: Write your first Flutter app](https://flutter.dev/docs/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://flutter.dev/docs/cookbook)
+## 🧰 Tech Stack
 
-For help getting started with Flutter, view our
-[online documentation](https://flutter.dev/docs), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+| Area | Used |
+|---|---|
+| State management | Provider |
+| Database | sqflite |
+| Formatting | intl |
+
+## 🚀 Getting Started
+
+```bash
+git clone https://github.com/Osama0habib/todo_app_couree.git
+cd todo_app_couree
+flutter pub get
+flutter run
+```
+
+## 👨‍💻 Author
+
+**Osama Habib**, Flutter & mobile developer
+
+[![GitHub](https://img.shields.io/badge/GitHub-Osama0habib-181717?style=flat&logo=github)](https://github.com/Osama0habib)
